@@ -1,6 +1,6 @@
 ### Hi, I'm Emmanuel 👋
 
-Full-stack developer based between Cape Town and Lagos, working with teams worldwide. I build web platforms, APIs and Android apps, and I care most about data integrity and shipping things that people actually use.
+Full-stack developer based in Nigeria, working with teams worldwide. I build web platforms, APIs, and Android apps, and I care most about data integrity and shipping things that people actually use.
 
 🌐 **Portfolio:** [onweemmanuel.github.io/MyPortfolio](https://onweemmanuel.github.io/MyPortfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/emmanuel-onwe-97355a184/)
 
@@ -16,6 +16,6 @@ Full-stack developer based between Cape Town and Lagos, working with teams world
 
 #### Stack
 
-PHP / Laravel · MySQL · Redis · Angular / TypeScript · React · Flutter · Docker · Nginx · Linux
+PHP / Laravel · C# · .NET · MySQL · Redis · Angular/React · Javascript/TypeScript · Flutter · Docker · etc
 
 Much of my professional work lives in private company repositories. The links above are the best place to see it.
