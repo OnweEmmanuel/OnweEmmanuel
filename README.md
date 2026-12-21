@@ -16,6 +16,6 @@ Full-stack developer based in Nigeria, working with teams worldwide. I build web
 
 #### Stack
 
-PHP / Laravel · C# · .NET · MySQL · Redis · Angular/React · Javascript/TypeScript · Flutter · Docker · etc
+PHP / Laravel · C# · .NET · Python · Kotlin · MySQL · Redis · Angular/React · Javascript/TypeScript · Flutter · Docker · etc
 
 Much of my professional work lives in private company repositories. The links above are the best place to see it.
