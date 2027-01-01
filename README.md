@@ -55,21 +55,21 @@ Invoicing for small businesses, from draft to sent to paid. The server calculate
 ## More work
 
 <p>
-<a href="https://www.konturatech.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-konturatech-dark.svg"><img src="assets/card-konturatech-light.svg" width="392" alt="Konturatech (2026). Corporate compliance and secretarial services made simpler."></picture></a>
-<a href="https://infodocs.co.za/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-infodocs-dark.svg"><img src="assets/card-infodocs-light.svg" width="392" alt="InfoDocs (2024–26). API endpoints, features and UI for a company-secretarial SaaS platform."></picture></a>
-<a href="https://crypto.easyequities.co.za/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-easycrypto-dark.svg"><img src="assets/card-easycrypto-light.svg" width="392" alt="EasyCrypto (2021–23). Full-stack work on EasyEquities' crypto platform: features, testing and improvements."></picture></a>
-<a href="https://github.com/OnweEmmanuel/MyPortfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio-light.svg" width="392" alt="My portfolio (Open source). Rebuilt from vanilla HTML to React, with a typing editor, scroll-driven art and a working terminal."></picture></a>
-<a href="https://kassimd813-cloud.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-olutomi-dark.svg"><img src="assets/card-olutomi-light.svg" width="392" alt="Olutomi Kassim (Client). A digital CV for a mathematics educator, designed around graphs and equations."></picture></a>
-<a href="https://github.com/OnweEmmanuel/habivelo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-habivelo-dark.svg"><img src="assets/card-habivelo-light.svg" width="392" alt="Habivelo (Discontinued). A rental-property workspace for landlords, built with Laravel, PostgreSQL and Angular."></picture></a>
+<a href="https://www.konturatech.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-konturatech-dark.svg"><img src="assets/card-konturatech-light.svg" width="420" alt="Konturatech (2026). Corporate compliance and secretarial services made simpler."></picture></a>
+<a href="https://infodocs.co.za/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-infodocs-dark.svg"><img src="assets/card-infodocs-light.svg" width="420" alt="InfoDocs (2024–26). API endpoints, features and UI for a company-secretarial SaaS platform."></picture></a>
+<a href="https://crypto.easyequities.co.za/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-easycrypto-dark.svg"><img src="assets/card-easycrypto-light.svg" width="420" alt="EasyCrypto (2021–23). Full-stack work on EasyEquities' crypto platform: features, testing and improvements."></picture></a>
+<a href="https://github.com/OnweEmmanuel/MyPortfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio-light.svg" width="420" alt="My portfolio (Open source). Rebuilt from vanilla HTML to React, with a typing editor, scroll-driven art and a working terminal."></picture></a>
+<a href="https://kassimd813-cloud.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-olutomi-dark.svg"><img src="assets/card-olutomi-light.svg" width="420" alt="Olutomi Kassim (Client). A digital CV for a mathematics educator, designed around graphs and equations."></picture></a>
+<a href="https://github.com/OnweEmmanuel/habivelo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-habivelo-dark.svg"><img src="assets/card-habivelo-light.svg" width="420" alt="Habivelo (Discontinued). A rental-property workspace for landlords, built with Laravel, PostgreSQL and Angular."></picture></a>
 </p>
 
 ## Stack
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" width="392" alt="Backend: PHP, Laravel, C#, ASP.NET Core, Node.js, Python."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frontend-dark.svg"><img src="assets/stack-frontend-light.svg" width="392" alt="Frontend: TypeScript, JavaScript, Angular, React."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="392" alt="Mobile: Flutter, Kotlin."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" width="392" alt="Data and infra: PostgreSQL, MySQL, Redis, Docker."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" width="420" alt="Backend: PHP, Laravel, C#, ASP.NET Core, Node.js, Python."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-frontend-dark.svg"><img src="assets/stack-frontend-light.svg" width="420" alt="Frontend: TypeScript, JavaScript, Angular, React."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" width="420" alt="Mobile: Flutter, Kotlin."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" width="420" alt="Data and infra: PostgreSQL, MySQL, Redis, Docker."></picture>
 </p>
 
 Much of my professional work lives in private company repositories. The links above are the best place to see it.
