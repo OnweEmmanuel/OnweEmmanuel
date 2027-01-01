@@ -72,4 +72,4 @@ Invoicing for small businesses, from draft to sent to paid. The server calculate
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" width="420" alt="Data and infra: PostgreSQL, MySQL, Redis, Docker."></picture>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fineprint-dark.webp"><img src="assets/fineprint-light.webp" width="397" alt="Much of my professional work lives in private company repositories. The links above are the best place to see it."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fineprint-dark.svg"><img src="assets/fineprint-light.svg" width="420" alt="Much of my professional work lives in private company repositories. The links above are the best place to see it."></picture></p>
